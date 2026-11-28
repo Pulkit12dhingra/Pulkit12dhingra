@@ -1,39 +1,38 @@
 # Pulkit Dhingra
 
-**AI Engineer | Applied AI & Machine Learning | LLMs, Agentic Systems & MLOps**
+**AI Engineer | Applied AI, Edge ML & Intelligent Systems | MLOps**
 
-I am an AI Engineer at Ford Motor Company, building production-grade AI/ML solutions across LLM applications, agentic workflows, machine learning and cloud-based systems. I have 3+ years of experience spanning AI/ML, data science and software engineering, and an MSc in Data Science (Distinction) from the University of Bristol.
+I build and operationalise intelligent software across applied AI, machine learning, edge computing and data-driven products. My work spans LLM-powered applications, agentic workflows, embedded/edge ML pipelines, computer vision and scalable data systems.
 
-I enjoy taking ideas from experimentation to reliable systems: designing model and data pipelines, evaluating LLM-powered applications, and deploying and monitoring services in production environments.
+Currently an AI Engineer at Ford Motor Company, with 3+ years of experience across AI/ML, data science and software engineering. MSc in Data Science (Distinction), University of Bristol.
 
-## Areas of focus
+## What I work on
 
-- **Generative AI:** LLM applications, RAG, agentic workflows, prompt and model evaluation
-- **Machine Learning:** Deep learning, NLP, information retrieval, embeddings and model development
-- **MLOps & Engineering:** End-to-end ML lifecycle, evaluation, observability, deployment and monitoring
-- **Cloud & Platforms:** Docker, Kubernetes, AWS and GCP
-- **Programming & Data:** Python, SQL, PySpark, NumPy, Pandas and scikit-learn
+- **Applied AI:** LLM applications, RAG, agentic systems, document intelligence and model evaluation
+- **Machine Learning:** Deep learning, NLP, computer vision, graph learning and predictive modelling
+- **Embedded & Edge Systems:** Sensor analytics, real-time signal processing, C++ inference and edge ML deployment
+- **Software & MLOps:** Python, C++, APIs, testing, Docker, Kubernetes, cloud deployment and observability
+- **Data Engineering & Analytics:** SQL, PySpark, data pipelines, dashboards and optimisation
 
 ## Selected projects
 
-A selection of projects exploring applied AI, language models, graph learning and developer tooling:
-
-| Project | What it explores |
+| Project | Focus |
 |---|---|
-| [Query Automation Agent](https://github.com/Pulkit12dhingra/Query_Agent) | Natural-language-to-SQL using LLMs, retrieval-augmented context, and CLI/API interfaces |
-| [Research Agent](https://github.com/Pulkit12dhingra/research-agent) | Multi-source research and answer synthesis, with asynchronous orchestration, memory and concurrency patterns |
-| [MemGCN / GraphMemPPMI](https://github.com/Pulkit12dhingra/GraphMemPPMI) | Memory-enhanced graph convolutional networks for graph-structured data |
-| [NotebookFlow](https://github.com/Pulkit12dhingra/NotebookFlow) | Experimental visualisation of Jupyter notebook dependencies as an editable workflow graph |
-| [LLM-Powered Contract Analysis](https://github.com/Pulkit12dhingra/LLM-Powered-Contract-Analysis) | Extracting contract terms and exploring AI-assisted review of supply-chain clauses and risks |
+| [Scooter IMU Analytics / EdgeScoot](https://github.com/Pulkit12dhingra/scooter-imu-analytics) | Embedded edge-ML pipeline for scooter sensor analytics, with C++17 stream processing, ONNX inference, signal features and real-time use cases |
+| [Automated Document Parser](https://github.com/Pulkit12dhingra/automated-document-parser) | Python document-parsing library supporting multiple formats and PDF extraction backends, designed for downstream RAG workflows |
+| [E-commerce Pricing Insights](https://github.com/Pulkit12dhingra/ecommerce-pricing-insights) | SQL, Spark and Python analytics for e-commerce pricing, supported by a dashboard and technical write-up |
+| [Supply Chain Route Optimisation](https://github.com/Pulkit12dhingra/Supply-Chain-Route-Optimization) | Interactive application exploring multimodal shipment routing, cost and delivery-time trade-offs |
+| [Drishti Sight](https://github.com/Pulkit12dhingra/Drishti-Sight) | Computer-vision accessibility prototype using object detection and contextual audio feedback |
 
-These repositories are at different stages of maturity. Please refer to each project's README for its current scope, setup instructions and limitations.
+These projects represent different stages of development, from research prototypes to more structured software and edge-computing work. Please see each repository for implementation details, setup and current limitations.
 
-## Writing and portfolio
+## Writing, portfolio & projects
 
-- **[Portfolio](https://pulkit12dhingra.github.io/portfolio/)**
-- **[Byte-Sized-Brilliance-AI Blog](https://pulkit12dhingra.github.io/Blog/)**
+- **[Portfolio website](https://pulkit12dhingra.github.io/portfolio/)** — professional experience, projects and background
+- **[Byte-Sized Brilliance AI Blog](https://pulkit12dhingra.github.io/Blog/)** — technical articles and hands-on explorations across AI, ML, software engineering and practical implementation
+- **[GitHub repositories](https://github.com/Pulkit12dhingra?tab=repositories)** — experiments, software projects and learning work
 
-I write about practical AI/ML concepts, engineering approaches and experiments, with an emphasis on making technical ideas easier to understand and apply.
+I use the blog to document concepts and engineering approaches in a practical, technical format, including the JEV article series.
 
 ## Connect
 
@@ -44,4 +43,4 @@ I write about practical AI/ML concepts, engineering approaches and experiments, 
 - [LeetCode](https://leetcode.com/u/pulkit12dhingra/)
 - [Tableau Public](https://public.tableau.com/app/profile/pulkit.dhingra/vizzes)
 
-I am interested in connecting with people working on applied AI, ML systems, LLM applications and intelligent products.
+I’m interested in building reliable AI products and intelligent systems that connect models, software and the physical world.
